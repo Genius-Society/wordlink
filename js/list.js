@@ -12,7 +12,7 @@ function wordlist(ord, list) {
 		$.each(data, function (i, item) {
 			QA[m[k % fl]] = [item.Question, item.Answer, item.Options];
 			k++;
-			if (k >= top) { return; }
+			if (k >= tl) { return false; }
 			else if (k % fl == 0) { m = mess(k, fragtop(k, tl, fl)); }
 		})
 	});
