@@ -29,7 +29,7 @@ jobs:
           GIT_TOKEN: ${{ secrets.GIT_TOKEN }}
           BASE_URL: ${{ secrets.BASE_URL }}
         run: |
-          git clone https://oauth2:$MS_TOKEN@www.modelscope.cn/studios/Genius-Society/wordlinks.git ../ms_repo
+          git clone https://oauth2:$MS_TOKEN@www.modelscope.cn/studios/Genius-Society/wordlink.git ../ms_repo
           rm -rf ./.git* ./*.py ./*.txt ./LICENSE ./README.md
           cp -rf ../ms_repo/.git ./
           if [ -n "$(git status --porcelain)" ]; then
