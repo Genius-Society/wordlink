@@ -2,8 +2,8 @@
 [![license](https://img.shields.io/github/license/Genius-Society/wordlink.svg)](https://github.com/Genius-Society/wordlink/blob/main/LICENSE)
 [![auto-sync](https://github.com/Genius-Society/wordlink/actions/workflows/auto-sync.yml/badge.svg)](https://github.com/Genius-Society/wordlink/actions/workflows/auto-sync.yml)
 [![cloudflare](https://img.shields.io/badge/cloudflare-wordlinks-f6821f.svg)](https://wordlinks.pages.dev)
-[![hf](https://img.shields.io/badge/huggingface-wordlink-ffd21e.svg)](https://huggingface.co/datasets/Genius-Society/wordlink)
-[![ms](https://img.shields.io/badge/modelscope-wordlink-624aff.svg)](https://www.modelscope.cn/datasets/Genius-Society/wordlink)
+[![hf](https://img.shields.io/badge/huggingface-wordlink-ffd21e.svg)](https://huggingface.co/collections/Genius-Society/wordlink)
+[![ms](https://img.shields.io/badge/modelscope-wordlink-624aff.svg)](https://www.modelscope.cn/collections/Genius-Society/TOEFL--cihui)
 [![bili](https://img.shields.io/badge/bilibili-BV1yTrgYVEVK-fc8bab.svg)](https://www.bilibili.com/video/BV1yTrgYVEVK)
 [![missevan](https://img.shields.io/badge/missevan-80473-000000.svg)](https://www.missevan.com/mdrama/80473)
 
